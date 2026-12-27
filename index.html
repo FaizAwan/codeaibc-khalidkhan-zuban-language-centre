@@ -1,0 +1,131 @@
+<!doctype html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zuban Language Centre — English, Arabic, Chinese (Sample)</title>
+<meta name="description" content="Language centre sample website — language cards, chota level test quiz, WhatsApp admission.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,'Segoe UI',sans-serif;background:#fdfaf2;color:#17352b;overflow-x:hidden}
+.wrap{max-width:1120px;margin:auto;padding:0 18px}a{color:inherit}
+.top{position:sticky;top:0;z-index:20;background:#0e4d3a;color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;gap:10px}
+.logo{font-weight:900;font-size:21px}.logo span{color:#ffd166}
+.btn{display:inline-block;background:#e07a2f;color:#fff;padding:14px 24px;border-radius:999px;font-weight:900;text-decoration:none;border:0;cursor:pointer;min-height:48px;transition:.25s;box-shadow:0 10px 24px #e07a2f44}
+.btn:hover{transform:translateY(-3px)}.btn.teal{background:#0e7a5f}
+.hero{position:relative;padding:78px 0 96px;text-align:center;background:radial-gradient(640px 340px at 50% -80px,#bfe8d8,transparent),linear-gradient(180deg,#eaf7f0,#fdfaf2);overflow:hidden}
+.bubble{position:absolute;background:#fff;border:2px solid #0e4d3a;border-radius:18px;padding:10px 16px;font-weight:800;box-shadow:4px 4px 0 #0e4d3a;animation:float 5s ease-in-out infinite alternate;white-space:nowrap}
+.bubble:after{content:"";position:absolute;left:22px;bottom:-11px;border:6px solid transparent;border-top-color:#0e4d3a;border-left-color:#0e4d3a}
+@keyframes float{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-18px) rotate(2deg)}}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.08;margin:12px auto;max-width:820px}h1 span{color:#0e7a5f}h1 em{color:#e07a2f;font-style:normal}
+.hero p{line-height:1.75;font-size:17px;max-width:640px;margin:0 auto 26px;color:#33544a}
+.greet{font-size:clamp(22px,4vw,34px);font-weight:900;color:#0e4d3a;min-height:48px;transition:.4s}
+.sample{background:#ffd166;color:#4a3200;font-size:11px;font-weight:900;padding:3px 9px;border-radius:99px;vertical-align:middle}
+.marq{background:#0e4d3a;color:#ffe9b8;overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:800}
+.marq div{display:inline-block;animation:mq 22s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:62px 0}h2{font-size:clamp(28px,4.5vw,44px);margin:0 0 8px}h2 span{color:#e07a2f}.sub{line-height:1.7;color:#33544a;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;perspective:1000px}
+.flip{height:250px;cursor:pointer}.flipIn{position:relative;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.flip.flipped .flipIn{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:24px;display:flex;flex-direction:column;justify-content:center}
+.front{color:#fff}.front .flag{font-size:46px}.front h3{margin:8px 0 4px;font-size:25px}.front p{opacity:.92;line-height:1.55;font-size:14px}
+.back{background:#fff;border:2px solid #0e4d3a;transform:rotateY(180deg)}.back p{line-height:1.65;font-size:14px;color:#33544a}
+.price{font-size:23px;font-weight:900;color:#0e7a5f}
+.panel{background:#fff;border:2px solid #0e4d3a;border-radius:26px;padding:30px;box-shadow:10px 10px 0 #bfe8d8;display:grid;grid-template-columns:1.15fr .85fr;gap:28px}
+.q{margin:18px 0}.q b{display:block;margin-bottom:10px;line-height:1.5}
+.ans{display:block;width:100%;text-align:left;padding:14px 16px;margin:8px 0;border:2px solid #cfe3da;border-radius:14px;background:#fdfaf2;cursor:pointer;font-size:16px;min-height:52px;transition:.2s}
+.ans:hover{border-color:#0e7a5f}.ans.right{background:#dcf5e8;border-color:#0e7a5f;font-weight:800}.ans.wrong{background:#ffe3e3;border-color:#c0392b}
+label{font-weight:800;display:block;margin:16px 0 7px}
+input,select,textarea{width:100%;padding:14px;border:2px solid #cfe3da;border-radius:12px;font-size:16px;min-height:48px;background:#fff}
+.slip{background:#0e4d3a;color:#eafff5;border-radius:18px;padding:22px;line-height:1.9;height:fit-content;position:sticky;top:84px}
+.slip b{color:#ffd166}.reveal{opacity:0;transform:translateY(32px);transition:.8s}.reveal.in{opacity:1;transform:none}
+footer{background:#0e4d3a;color:#d8f2e6;text-align:center;padding:36px 18px;line-height:1.8}
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#06351a;font-weight:900;padding:15px 20px;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px #0007}
+@media(max-width:900px){.grid,.panel{grid-template-columns:1fr}.bubble{display:none}.slip{position:static}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header class="top"><div class="wrap"><div class="logo">💬 ZUBAN <span>Language Centre</span></div><a class="btn" href="#admission">Admission Lein</a></div></header>
+<div class="hero">
+<div class="bubble" style="left:5%;top:64px">Hello! 🇬🇧</div>
+<div class="bubble" style="right:5%;top:84px;animation-delay:1s">مرحبا 🇸🇦</div>
+<div class="bubble" style="left:9%;bottom:70px;animation-delay:1.8s">你好 🇨🇳</div>
+<div class="bubble" style="right:9%;bottom:96px;animation-delay:.5s">Bonjour 🇫🇷</div>
+<div class="wrap"><span class="sample">SAMPLE WEBSITE</span>
+<h1>Nayi <span>zuban</span>,<br>nayi <em>duniya</em> ke darwaze</h1>
+<div class="greet" id="greet">Assalamualaikum! 👋</div>
+<p>English, Arabic, Chinese aur French — bolna, likhna aur interview ki tayyari. Pehle chota sa level test dein, phir sahi class chunein.</p>
+<a class="btn teal" href="#quiz">Level Test Dein ✍️</a> <a class="btn" href="#langs">Zubanain Dekhein</a></div></div>
+<div class="marq"><div>ENGLISH • العربية • 中文 • FRANÇAIS • IELTS TAYYARI • SPOKEN ENGLISH • ENGLISH • العربية • 中文 • FRANÇAIS • IELTS TAYYARI • SPOKEN ENGLISH •&nbsp;</div></div>
+<section id="langs"><div class="wrap reveal"><h2>Kaunsi zuban <span>seekhni hai?</span></h2>
+<p class="sub">Card par click karein — card palat kar fees aur tafseel dikhayega. Dobara click se admission slip bhar jayegi. Fees Sample hain.</p>
+<div class="grid" id="langGrid"></div></div></section>
+<section id="quiz" style="background:#eaf7f0"><div class="wrap reveal"><h2>✍️ Chota sa <span>level test</span></h2>
+<p class="sub">5 sawal, English ke. Jawab dabate hi sahi/ghalat rang se pata chalega, akhir mein level ka mashwara milega. Ye sirf demo test hai.</p>
+<div class="panel"><div id="quizBox"></div>
+<div class="slip" id="quizSlip"><b>📊 AAPKA RESULT</b><br>Abhi test shuru karein…<br><small>Sawal: 0 / 5</small></div></div></div></section>
+<section id="admission"><div class="wrap reveal"><h2>Admission <span>form</span></h2>
+<p class="sub">Submit par tafseel WhatsApp par jayegi. Fees JazzCash / Easypaisa / Cash.</p>
+<div class="panel"><form id="form">
+<label>Student ka naam</label><input id="name" required placeholder="Masalan: Maryam Khan">
+<label>Mobile / WhatsApp number</label><input id="phone" required inputmode="tel" placeholder="03XX-XXXXXXX">
+<label>Zuban chunein</label><select id="langSel"></select>
+<label>Level</label><select id="level"><option>Beginner (shuru se)</option><option>Intermediate (thodi ati hai)</option><option>Advanced / Exam tayyari</option></select>
+<label>Note</label><textarea id="note" rows="3" placeholder="IELTS ke liye chahiye, shaam ki class..."></textarea>
+<br><button class="btn" type="submit" style="width:100%">WhatsApp Par Admission Bhejein 💬</button>
+</form><div class="slip" id="slip"></div></div></div></section>
+<footer>Zuban Language Centre <span class="sample">SAMPLE</span><br>Pakistan • WhatsApp: 0305 8545286 • JazzCash / Easypaisa / Cash<br>Fees Sample hain — asal maloomat client dega.</footer>
+<a class="wa" href="https://wa.me/923058545286?text=Assalamualaikum!%20Language%20course%20ki%20maloomat%20chahiye." target="_blank" rel="noopener">WhatsApp Karein</a>
+<script>
+/* ===== CLIENT SETTINGS / CONFIG — sirf yahan se badlein ===== */
+const CONFIG={
+ business:"Zuban Language Centre",
+ whatsapp:"923058545286",
+ langs:[
+  {name:"English (Spoken + IELTS)",flag:"🇬🇧",color:"linear-gradient(150deg,#0e7a5f,#083b2d)",months:3,fee:25000,desc:"Roz ki guftagu, interview aur IELTS tayyari.",back:"Bolne ki practice har class mein, grammar asaan tareeqe se, mock interview bhi."},
+  {name:"Arabic",flag:"🇸🇦",color:"linear-gradient(150deg,#b8860b,#6e4f00)",months:4,fee:20000,desc:"Quran samajhna aur Gulf mulkon ke liye bol chaal.",back:"Alif se shuru, roz marra jumlay, safar aur kaam ke liye mufeed alfaaz."},
+  {name:"Chinese (Mandarin)",flag:"🇨🇳",color:"linear-gradient(150deg,#c0392b,#6e150c)",months:5,fee:35000,desc:"Business aur CPEC rozgar ke liye Chinese.",back:"HSK level 1–2 ki tayyari, bolna aur likhna dono, tones ki practice."},
+  {name:"French",flag:"🇫🇷",color:"linear-gradient(150deg,#2456a6,#122c57)",months:4,fee:30000,desc:"Study aur immigration ke liye French.",back:"A1–A2 level, sunna-bolna zyada, exam pattern ki mashq."},
+  {name:"German",flag:"🇩🇪",color:"linear-gradient(150deg,#444,#141414)",months:5,fee:38000,desc:"Germany study/work ke liye German.",back:"A1–A2 Goethe pattern, grammar aur speaking practice."},
+  {name:"Urdu for Foreigners",flag:"🇵🇰",color:"linear-gradient(150deg,#0a7a42,#053d21)",months:2,fee:15000,desc:"Ghair mulkiyon ke liye asaan Urdu.",back:"Roz marra bol chaal, bazaar aur safar ke jumlay, Roman Urdu se shuru."}
+ ],
+ quiz:[
+  {q:"1. She ___ to school every day.",opts:["go","goes","going","gone"],a:1},
+  {q:"2. Yesterday, I ___ a new book.",opts:["buy","buys","bought","buying"],a:2},
+  {q:"3. 'Mehman' ko English mein kya kehte hain?",opts:["Host","Guest","Neighbour","Friend"],a:1},
+  {q:"4. Which sentence is correct?",opts:["I am agree with you","I agree with you","I agreeing you","Me agree you"],a:1},
+  {q:"5. If it rains tomorrow, we ___ at home.",opts:["stay","stays","will stay","stayed"],a:2}
+ ],
+ greetings:["Assalamualaikum! 👋","Hello! How are you? 🇬🇧","مرحبا! كيف حالك؟ 🇸🇦","你好! 你好吗? 🇨🇳","Bonjour! Ça va? 🇫🇷"]};
+/* ===== CONFIG KHATAM ===== */
+const $=id=>document.getElementById(id),fmt=n=>"Rs "+n.toLocaleString("en-PK");
+let sel=0,quizLevel="Test nahi diya";
+$("langGrid").innerHTML=CONFIG.langs.map((l,i)=>`<article class="flip" data-i="${i}"><div class="flipIn">
+<div class="face front" style="background:${l.color}"><div class="flag">${l.flag}</div><h3>${l.name}</h3><p>${l.desc}</p><b>Palat kar fees dekhein ↻</b></div>
+<div class="face back"><h3>${l.flag} ${l.name}</h3><p>${l.back}</p><p>Muddat: <b>${l.months} mahine</b></p><div class="price">${fmt(l.fee)} <span class="sample">SAMPLE</span></div><p style="color:#e07a2f"><b>Admission ke liye click karein →</b></p></div>
+</div></article>`).join("");
+$("langSel").innerHTML=CONFIG.langs.map((l,i)=>`<option value="${i}">${l.flag} ${l.name} — ${fmt(l.fee)} (Sample)</option>`).join("");
+document.querySelectorAll(".flip").forEach(card=>{let flipped=false;
+ card.onclick=()=>{if(!flipped){card.classList.add("flipped");flipped=true;}
+ else{sel=+card.dataset.i;$("langSel").value=sel;renderSlip();document.getElementById("admission").scrollIntoView({behavior:"smooth"});}};});
+/* quiz */
+let answered=0,score=0;
+$("quizBox").innerHTML=CONFIG.quiz.map((q,qi)=>`<div class="q"><b>${q.q}</b>${q.opts.map((o,oi)=>`<button type="button" class="ans" data-q="${qi}" data-o="${oi}">${o}</button>`).join("")}</div>`).join("");
+document.querySelectorAll(".ans").forEach(btn=>btn.onclick=()=>{
+ const qi=+btn.dataset.q,oi=+btn.dataset.o,q=CONFIG.quiz[qi];
+ if(btn.parentElement.dataset.done)return;btn.parentElement.dataset.done=1;answered++;
+ if(oi===q.a){score++;btn.classList.add("right");}else{btn.classList.add("wrong");
+  btn.parentElement.querySelectorAll(".ans")[q.a].classList.add("right");}
+ if(answered===CONFIG.quiz.length){
+  quizLevel=score>=4?"Advanced / Exam tayyari":score>=2?"Intermediate (thodi ati hai)":"Beginner (shuru se)";
+  $("level").value=quizLevel;
+  $("quizSlip").innerHTML=`<b>📊 AAPKA RESULT</b><br>Score: <b>${score} / 5</b><br>Mashwara level: <b>${quizLevel}</b><br><small>Ye demo test hai — asal level class mein confirm hoga. Admission form mein level khud bhar gaya hai.</small>`;
+  renderSlip();
+ }else $("quizSlip").innerHTML=`<b>📊 AAPKA RESULT</b><br>Ab tak score: <b>${score}</b><br><small>Sawal: ${answered} / 5</small>`;});
+function renderSlip(){const l=CONFIG.langs[sel];
+ $("slip").innerHTML=`<b>💬 ADMISSION SLIP (Sample)</b><br>Student: ${$("name").value||"—"}<br>Mobile: ${$("phone").value||"—"}<br>Zuban: <b>${l.flag} ${l.name}</b><br>Level: ${$("level").value}<br>Level test: ${quizLevel}<br>Fees: <b>${fmt(l.fee)}</b> (${l.months} mahine)`;}
+["name","phone","level","note"].forEach(id=>$(id).addEventListener("input",renderSlip));
+$("langSel").onchange=e=>{sel=+e.target.value;renderSlip();};
+$("form").onsubmit=e=>{e.preventDefault();const l=CONFIG.langs[sel];
+ const msg=`Assalamualaikum! ${CONFIG.business} admission:%0ANaam: ${encodeURIComponent($("name").value)}%0AMobile: ${encodeURIComponent($("phone").value)}%0AZuban: ${encodeURIComponent(l.name)} (${fmt(l.fee)} Sample)%0ALevel: ${encodeURIComponent($("level").value)}%0ALevel test: ${encodeURIComponent(quizLevel)}%0ANote: ${encodeURIComponent($("note").value||"-")}`;
+ window.open(`https://wa.me/${CONFIG.whatsapp}?text=${msg}`,"_blank");};
+let gi=0;setInterval(()=>{gi=(gi+1)%CONFIG.greetings.length;const g=$("greet");g.style.opacity=0;
+ setTimeout(()=>{g.textContent=CONFIG.greetings[gi];g.style.opacity=1;},350);},2600);
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+renderSlip();
+</script></body></html>
